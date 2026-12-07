@@ -1,0 +1,4 @@
+vkbottle
+requests
+python-dotenv
+vininfo
